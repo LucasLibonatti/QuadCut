@@ -1,0 +1,51 @@
+# Dependências e build
+/node_modules
+/.tools/
+/.next/
+/out/
+/build/
+/coverage/
+/public/ffmpeg/
+/.vercel/
+/.vitest/
+*.log
+*.tsbuildinfo
+next-env.d.ts
+
+# Variáveis de ambiente e segredos (nunca versionar)
+.env*
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Configurações locais de agentes de IA e MCP
+.agents/
+.claude/
+.cursor/
+.codex/
+.gemini/
+.mcp.json
+mcp.json
+
+# Documentos internos de planejamento e especificação (manter apenas README.md no repositório)
+AGENTS.md
+ARCHITECTURE.md
+DESIGN.md
+INTEGRATIONS.md
+LEGAL.md
+PLANNER.md
+PRD.md
+PROGRESS.md
+QA.md
+SCHEMA.md
+SECURITY.md
+SKILLS.md
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

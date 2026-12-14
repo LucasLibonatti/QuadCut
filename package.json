@@ -1,0 +1,37 @@
+{
+  "name": "quadcut",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24.21.0 <25"
+  },
+  "scripts": {
+    "sync:ffmpeg": "node scripts/sync-ffmpeg-core.mjs",
+    "predev": "npm run sync:ffmpeg",
+    "dev": "next dev",
+    "prebuild": "npm run sync:ffmpeg",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:wasm": "vitest run --config tests/ffmpeg.config.mts",
+    "verify:security": "node scripts/verify-security-build.mjs"
+  },
+  "dependencies": {
+    "@ffmpeg/ffmpeg": "0.12.15",
+    "@ffmpeg/util": "0.12.2",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@ffmpeg/core": "0.12.10",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}
