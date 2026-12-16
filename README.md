@@ -10,6 +10,14 @@ O **QuadCut** é um estúdio web *mobile-first*, *stateless* e focado em privaci
 
 ---
 
+## Preview Visual
+
+| 01 · Ingestão (Link ou Galeria) | 02 · Enquadramento 1:1 e Corte (`0,1s`) | 03 · Corte Pronto e Envio |
+| :---: | :---: | :---: |
+| ![Etapa 1: seleção de vídeo local ou link](./docs/screenshots/01-ingestao.png) | ![Etapa 2: enquadramento óptico 1:1 e timeline](./docs/screenshots/02-enquadramento-corte.png) | ![Etapa 3: vídeo 512x512 pronto para envio e download](./docs/screenshots/03-envio.png) |
+
+---
+
 ## Funcionalidades Principais
 
 - **Fluxo completo em 3 etapas sem cadastro:** importe um vídeo da galeria do dispositivo (`MP4`, `MOV`, `WebM`, `MKV`) ou cole um link público (com extração automática da URL mesmo em meio a texto copiado) e comece a editar imediatamente.
@@ -119,6 +127,7 @@ flowchart LR
 
 ```text
 QuadCut/
+├── docs/screenshots/      # Capturas de tela usadas na documentação
 ├── public/                # Service Worker (sw.js) e ícones PWA
 ├── scripts/               # sync-ffmpeg-core, verify-security-build, check-server e fixtures
 ├── src/
